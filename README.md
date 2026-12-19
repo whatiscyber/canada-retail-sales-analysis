@@ -14,7 +14,7 @@ Statistics Canada, Table 20-10-0056-01, Monthly retail trade sales by province a
 
 ## Method
 1. clean.py loads the raw file, keeps unadjusted rows, tags each row as Canada, Province or City and as Total, Category or Detail industry level, and writes retail_clean.csv and a SQLite database.
-2. queries.sql answers six questions. Results are saved in sql_results.
+2. queries.sql answers six questions. Results are saved in sql-results.
 3. Excel pivots reproduce the national and provincial totals, and they match the SQL results.
 4. The Power BI dashboard shows annual sales, sales by province and e-commerce sales.
 
@@ -28,7 +28,7 @@ Double-counting traps handled: seasonally adjusted vs unadjusted rows, e-commerc
 - General merchandise retailers grew fastest between 2019 and 2025, at about +62%.
 
 ## Dashboard
-<img width="1112" height="626" alt="Dashboard" src="https://github.com/user-attachments/assets/a6db2484-b880-4665-b39d-cab9a321f05d" />
+[Dashboard](Dashboard.png)
 
 ## Next steps
 Add inflation adjustment, compare against population growth, and test seasonality by province.
