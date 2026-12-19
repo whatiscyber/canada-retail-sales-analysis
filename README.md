@@ -34,4 +34,4 @@ Double-counting traps handled: seasonally adjusted vs unadjusted rows, e-commerc
 Add inflation adjustment, compare against population growth, and test seasonality by province.
 
 ## Files
-clean.py, queries.sql, sql_results/, retail_analysis.xlsx, Dashboard.png
+clean.py, queries.sql, sql-results/, retail_analysis.xlsx, Dashboard.png
